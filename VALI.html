@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaishu ❤️ Swetha</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ffe6f2,#f3d9ff,#ffffff);
+    color:#4b004f;
+    overflow-x:hidden;
+}
+
+/* PASSWORD SCREEN */
+#loginPage{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-box{
+    background:white;
+    padding:50px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    text-align:center;
+    width:350px;
+}
+
+.login-box input{
+    width:100%;
+    padding:12px;
+    margin-top:20px;
+    border-radius:25px;
+    border:1px solid #ccc;
+    text-align:center;
+}
+
+.login-box button{
+    margin-top:20px;
+    padding:12px 30px;
+    border:none;
+    border-radius:25px;
+    background:#e60073;
+    color:white;
+    cursor:pointer;
+}
+
+.error{
+    margin-top:15px;
+    color:red;
+    font-size:0.9rem;
+}
+
+/* MAIN WEBSITE */
+#mainWebsite{
+    display:none;
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    width:100%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    padding:18px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    z-index:1000;
+}
+
+nav a{
+    text-decoration:none;
+    font-weight:500;
+    color:#4b004f;
+}
+
+/* SECTION */
+section{
+    padding:140px 20px 80px;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* CARD */
+.card{
+    background:white;
+    max-width:900px;
+    padding:50px 40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1,h2{
+    font-family:'Playfair Display',serif;
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.content{
+    text-align:justify;
+    line-height:1.9;
+}
+
+/* HEARTS */
+.heart{
+    position:fixed;
+    top:-10px;
+    font-size:22px;
+    animation:fall linear infinite;
+    z-index:0;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh);
+    }
+}
+
+/* BUTTONS */
+.proposal-btn{
+    display:inline-block;
+    margin:15px;
+    padding:14px 35px;
+    border:none;
+    border-radius:30px;
+    background:#e60073;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+#noBtn{
+    background:#999;
+    position:relative;
+}
+
+#finalMessage{
+    margin-top:20px;
+    text-align:center;
+    font-weight:600;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PASSWORD PAGE -->
+<div id="loginPage">
+    <div class="login-box">
+        <h2>🔐 Private Love Website</h2>
+        <p>Enter Secret Password 💕</p>
+        <input type="password" id="passwordInput" placeholder="Enter Password">
+        <button onclick="checkPassword()">Unlock ❤️</button>
+        <p class="error" id="errorMsg"></p>
+    </div>
+</div>
+
+<!-- MAIN WEBSITE -->
+<div id="mainWebsite">
+
+<nav>
+<a href="#home">Home</a>
+<a href="#story">Our Story</a>
+<a href="#memories">Memories</a>
+<a href="#forever">Forever</a>
+<a href="#promises">Promises</a>
+<a href="#proposal">Proposal</a>
+</nav>
+
+<section id="home">
+<div class="card">
+<h1>Happy Galentine’s Day My Beautiful VAISHU 💖</h1>
+<div class="content">
+<p>VAISHU… From the moment you walked into my life on JULY 4, 2019, something inside me changed forever.</p>
+<p>It wasn’t just love… it was peace.</p>
+<p>It was comfort.</p>
+<p>It was home.</p>
+<p>You became my favorite notification.</p>
+<p>My safest place.</p>
+<p>My biggest strength.</p>
+<p>My softest smile.</p>
+<p>Every day with you feels magical.</p>
+<p>Every conversation with you feels special.</p>
+<p>Even silence with you feels beautiful.</p>
+<p>You are not just my girlfriend…</p>
+<p>You are my heart’s happiest decision.</p>
+</div>
+</div>
+</section>
+
+<section id="story">
+<div class="card">
+<h2>Our Story 💖</h2>
+<div class="content">
+<p>That day wasn’t just another date.</p>
+<p>It became the beginning of something pure, something real, something eternal.</p>
+<p>From strangers… To friends… To best friends… To soulmates.</p>
+<p>We built memories in small moments. Late night talks.</p>
+<p>Random laughs.</p>
+<p>Jealous fights.</p>
+<p>Cute apologies.</p>
+<p>Endless care.</p>
+<p>Every step we took together made our bond stronger.</p>
+<p>And today… I know one thing clearly — You are my forever.</p>
+</div>
+</div>
+</section>
+
+<section id="memories">
+<div class="card">
+<h2>Memories 💕</h2>
+<div class="content">
+<p>💗 “My Forever Smile”</p>
+<p>💕 “The Reason My Heart Feels Safe”</p>
+<p>💖 “My Home Is Wherever You Are”</p>
+<p>💘 “My Happiness Has Your Name”</p>
+<p>💞 “The Girl Who Changed My World”</p>
+<p>💕 MY PROMISES – Emotional Section</p>
+</div>
+</div>
+</section>
+
+<section id="forever">
+<div class="card">
+<h2>My Forever Words 💍</h2>
+<div class="content">
+<p>VAISHU… Not just in this life…</p>
+<p>Not just in this moment…</p>
+<p>But in every lifetime that destiny gives us… I want you.</p>
+<p>If there is another birth, I will search for you again.</p>
+<p>If there is another world, I will find you there too.</p>
+<p>Because loving you feels like fate.</p>
+<p>So today, with all my heart…</p>
+<p>With all my dreams…</p>
+<p>With all my future…</p>
+<p>I ask you… 💍</p>
+<p>Will you marry me?</p>
+<p>Will you be my forever?</p>
+<p>Will you choose me in every life to come?</p>
+</div>
+</div>
+</section>
+
+<section id="promises">
+<div class="card">
+<h2>My Promises 💞</h2>
+<div class="content">
+<p>VAISHU… Loving you is not a choice I made once.</p>
+<p>It’s a choice I make every single day.</p>
+<p>I promise:</p>
+<p>To stand beside you in your strongest and weakest moments.</p>
+<p>To support your dreams like they are my own.</p>
+<p>To respect your feelings always.</p>
+<p>To protect your heart gently.</p>
+<p>To never let you feel alone.</p>
+<p>To hold your hand during every storm.</p>
+<p>To celebrate every small win of yours.</p>
+<p>To wipe your tears before they fall.</p>
+<p>No matter what life brings… I will stand beside you.</p>
+<p>Support you.</p>
+<p>Respect you.</p>
+<p>Love you endlessly.</p>
+<p>Even if you make mistakes… I will never stand against you.</p>
+<p>I will stand with you.</p>
+</div>
+</div>
+</section>
+
+<section id="proposal">
+<div class="card">
+<h1>Will You Be My Forever? 💍</h1>
+<button class="proposal-btn" onclick="sayYes()">Yes Forever 💙</button>
+<button class="proposal-btn" id="noBtn" onclick="moveNo()">No 😢</button>
+<p id="finalMessage"></p>
+</div>
+</section>
+
+</div>
+
+<script>
+
+var heartColor="❤️";
+
+function checkPassword(){
+    var correctPassword="priya3109";
+    var entered=document.getElementById("passwordInput").value;
+
+    if(entered===correctPassword){
+        document.getElementById("loginPage").style.display="none";
+        document.getElementById("mainWebsite").style.display="block";
+        startHearts();
+    }else{
+        document.getElementById("errorMsg").innerHTML="Wrong password 😢 Try again my love!";
+    }
+}
+
+function startHearts(){
+    setInterval(()=>{
+        const heart=document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML=heartColor;
+        heart.style.left=Math.random()*100+"vw";
+        heart.style.animationDuration=(Math.random()*3+3)+"s";
+        document.body.appendChild(heart);
+        setTimeout(()=>heart.remove(),6000);
+    },300);
+}
+
+function sayYes(){
+    heartColor="💙";
+    document.getElementById("finalMessage").innerHTML=
+    "She said YES! 💙 Sweth ❤️ Vaishu – Our Forever Began 💖";
+}
+
+function moveNo(){
+    var btn=document.getElementById("noBtn");
+    btn.style.position="absolute";
+    btn.style.left=Math.random()*80+"%";
+    btn.style.top=Math.random()*80+"%";
+}
+
+</script>
+
+</body>
+</html>
